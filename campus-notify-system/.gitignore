@@ -1,1 +1,7 @@
-// .gitignore
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+*.log
+.env
+.DS_Store

@@ -1,1 +1,5 @@
-// package.json
+{
+	"name": "campus-notify-system",
+	"private": true,
+	"version": "1.0.0"
+}
